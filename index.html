@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultoría & Desarrollo - Estilo Global</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- ESTILO "BAUFEST" / CONSULTORA GLOBAL --- */
+
+        :root {
+            --color-principal: #cc0033; /* El Rojo/Rosado estilo Baufest (Acento fuerte) */
+            --color-texto: #333333;     /* Gris oscuro para textos (más elegante que negro puro) */
+            --color-fondo: #ffffff;     /* Blanco puro */
+            --gris-suave: #f4f4f4;      /* Para fondos de secciones alternas */
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif; /* Fuente limpia y moderna */
+            margin: 0;
+            padding: 0;
+            color: var(--color-texto);
+            background-color: var(--color-fondo);
+        }
+
+        /* BARRA DE NAVEGACIÓN */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky; /* Se queda pegada arriba al bajar */
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--color-texto);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* HERO SECTION: La imagen grande del principio */
+        .hero {
+            /* Usamos una imagen de oficinas modernas desde Unsplash */
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            height: 80vh; /* Ocupa el 80% de la altura de la pantalla */
+            background-size: cover; /* La imagen cubre todo sin deformarse */
+            background-position: center;
+            display: flex;
+            align-items: center; /* Centrado vertical */
+            justify-content: center; /* Centrado horizontal */
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        .btn-hero {
+            background-color: var(--color-principal);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            border-radius: 4px; /* Bordes ligeramente redondeados */
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-hero:hover {
+            background-color: #a30029; /* Un rojo más oscuro al pasar el mouse */
+        }
+
+        /* SECCIÓN DE SERVICIOS */
+        .section-padding {
+            padding: 80px 50px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 60px;
+            position: relative;
+        }
+        
+        /* El subrayado rojo debajo del título */
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--color-principal);
+            margin: 15px auto 0;
+        }
+
+        .grid-services {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            background: white;
+            width: 300px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Sombra elegante */
+            text-align: left;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px); /* Efecto de "flotar" al pasar el mouse */
+        }
+
+        .service-card h3 {
+            color: var(--color-principal);
+            font-size: 1.5rem;
+            margin-top: 0;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #222;
+            color: white;
+            padding: 40px 50px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">NOMBRE DE SU EMPRESA</div>
+        <div style="font-weight: bold;">Menu &nbsp; &#9776;</div> </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Humanizando la Tecnología</h1>
+            <p>Consultoría estratégica, desarrollo de software y automatización para empresas que miran al futuro.</p>
+            <a href="#" class="btn-hero">Conoce nuestros servicios</a>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <h2 class="section-title">Qué hacemos</h2>
+        
+        <div class="grid-services">
+            <div class="service-card">
+                <h3>01. Consultoría</h3>
+                <p>Gestionamos la complejidad. Llevamos tus proyectos desde la idea hasta la ejecución con metodologías ágiles y visión de negocio.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>02. Desarrollo</h3>
+                <p>Creamos software robusto. Soluciones web y aplicaciones diseñadas para escalar y funcionar sin interrupciones.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>03. Automatización</h3>
+                <p>Optimizamos el tiempo. Conectamos tus herramientas digitales para eliminar tareas repetitivas y reducir errores.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Nombre de su Empresa. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
